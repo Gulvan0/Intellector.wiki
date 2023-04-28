@@ -80,7 +80,7 @@ rules:
   secs-added-manually: 15
 ```
 
-You can learn more about the parameters of both configs in the respective section.
+You can learn more about the parameters of both configs (there are actually more of them) in the respective section.
 
 ## 8. Start coding
 
@@ -92,6 +92,8 @@ Client-side code can be compiled by executing the batch file located in the repo
 ```
 
 To test the result, open the `build\html5\index.html` page with the Live Server. You can edit the `host`, `port` and `secure` parameters to switch between connecting to a prod and a local server.
+
+<br />
 
 Server-side code can be compiled simply by using this command:
 ```shell
