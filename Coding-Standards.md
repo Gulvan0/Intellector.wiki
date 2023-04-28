@@ -38,13 +38,13 @@ enum SomeEnum
 
 ### Class property
 
-```
+```haxe
 public var baz(default, null):Int;
 ```
 
 ### Class method
 
-```
+```haxe
 public function foo(bar:T):S
 {
    // Do something
@@ -53,7 +53,7 @@ public function foo(bar:T):S
 
 ### Function modifier order
 
-```
+```haxe
 public/private static/override inline function
 ```
 
