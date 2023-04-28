@@ -16,10 +16,24 @@ WIP
 
 ### Class declaration
 
+```haxe
+class SomeClass
+{
+   ...content...
+}
+```
+
 ### Enum declaration
 
-```
-enum 
+```haxe
+enum SomeEnum
+{
+    ConstructorA;
+    ConstructorB(a:Int, b:String);
+    
+    ConstructorC; //When enum has lots of constructors, it is okay to split them into groups by leaving an empty line
+    ConstructorD;
+}
 ```
 
 ### Class property
