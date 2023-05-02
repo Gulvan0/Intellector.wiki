@@ -24,7 +24,7 @@ To do this, simply execute the following:
 haxelib git haxeui-core https://github.com/haxeui/haxeui-core
 haxelib git haxeui-html5 https://github.com/haxeui/haxeui-html5
 haxelib install howlerjs
-haxelib install polygonal-ds
+haxelib git polygonal-ds https://github.com/polygonal/ds
 haxelib install format
 haxelib install haxe-strings
 haxelib install lzstring
@@ -89,6 +89,11 @@ After that, you're ready to go!
 Client-side code can be compiled by executing the batch file located in the repository root:
 ```shell
 ./build.bat
+```
+
+This is also possible (and works on MacOS/Linux), but may require cache cleanup:
+```shell
+haxe html5.hxml
 ```
 
 To test the result, open the `build\html5\index.html` page with the Live Server. You can edit the `host`, `port` and `secure` parameters to switch between connecting to a prod and a local server.
