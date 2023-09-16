@@ -31,6 +31,7 @@ haxelib install lzstring
 haxelib git argparse https://github.com/MattTuttle/argparse
 haxelib git hxWebSockets https://github.com/ianharrigan/hxWebSockets
 haxelib git yaml https://github.com/Gulvan0/hx-yaml
+haxelib git hscript_template https://github.com/filt3rek/hscript-template
 ```
 
 ## 5. Clone GitHub repositories
