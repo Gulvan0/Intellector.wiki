@@ -22,7 +22,7 @@ To do this, simply execute the following:
 
 ```shell
 haxelib git haxeui-core https://github.com/haxeui/haxeui-core
-haxelib git haxeui-html5 https://github.com/haxeui/haxeui-html5
+haxelib git haxeui-html5 https://github.com/haxeui/haxeui-html5 --never
 haxelib install howlerjs
 haxelib git polygonal-ds https://github.com/polygonal/ds
 haxelib install format
